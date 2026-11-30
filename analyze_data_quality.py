@@ -23,7 +23,7 @@ from zoneinfo import ZoneInfo
 INPUT = Path(sys.argv[1]) if len(sys.argv) > 1 else Path('data/nogales_border_observations.csv')
 OUTPUT = Path(sys.argv[2]) if len(sys.argv) > 2 else Path('reports')
 AZ = ZoneInfo('America/Phoenix')
-METHODOLOGY_VERSION = '2.3'
+METHODOLOGY_VERSION = '2.4'
 
 # Minutes either side of a scheduled opening/closing in which CBP's status may
 # legitimately lag the official time. Rows here are flagged, not treated as errors.
@@ -126,17 +126,26 @@ def update_age_minutes(collected, update_text):
     an update time later than the collection time is taken to be from the prior day.
     CBP labels these times MST; that label has not been independently verified.
     """
-    m = UPDATE_RE.search(update_text or '')
-    if not m:
+    text = update_text or ''
+    m = UPDATE_RE.search(text)
+    if m:
+        hour = int(m.group(1)) % 12 + (12 if m.group(3).lower() == 'p' else 0)
+        minute = int(m.group(2))
+    elif re.search(r'\bnoon\b', text, re.I):        # CBP writes 'At Noon MST'
+        hour, minute = 12, 0
+    elif re.search(r'\bmidnight\b', text, re.I):    # and 'At Midnight MST'
+        hour, minute = 0, 0
+    else:
         return None
-    hour = int(m.group(1)) % 12 + (12 if m.group(3).lower() == 'p' else 0)
     local = collected.replace(tzinfo=None)
-    upd = local.replace(hour=hour, minute=int(m.group(2)), second=0, microsecond=0)
+    upd = local.replace(hour=hour, minute=minute, second=0, microsecond=0)
     # CBP sometimes posts an update time up to about an hour AHEAD of the actual
     # time (e.g. 'At 2:00 pm' at 1:22 pm). Treat those as current (age 0), not as
     # yesterday's update. Only times more than 60 minutes ahead are prior-day.
     if upd > local + timedelta(minutes=60):
         upd -= timedelta(days=1)
+    elif upd + timedelta(days=1) <= local + timedelta(minutes=60):
+        return 0.0   # e.g. 'At Midnight' posted at 11:30 pm: next day's time, posted early
     return max(0.0, (local - upd).total_seconds() / 60)
 
 
