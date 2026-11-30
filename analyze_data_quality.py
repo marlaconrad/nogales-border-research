@@ -4,10 +4,11 @@
 Usage: python analyze_data_quality.py [input.csv] [output_directory]
 Requires Python 3.9+; no third-party packages.
 
-Methodology version: 2.3 (2026-11-10)
+Methodology version: 2.4 (2026-11-29)
   - Researcher-supplied schedules (see SCHEDULE NOTES below)
   - Freshness flag from the age of CBP's per-lane update time
   - Lane categories not offered at a crossing are labeled, not treated as missing
+  - v2.4: reads CBP update times written as 'Noon' or 'Midnight' (previously dropped)
   - v2.3: Mariposa cargo hours from CBP's official port page
   - v2.2: CBP update times up to 60 min ahead of collection count as current
   - Average waits use only scheduled-open, fresh, numeric, not-"Lanes Closed" rows
