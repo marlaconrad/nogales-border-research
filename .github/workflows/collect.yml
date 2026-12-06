@@ -1,8 +1,12 @@
 name: Collect Nogales border observations
 
+# Runs are started every 30 minutes by cron-job.org (since Nov 29, 2026), which
+# calls this workflow through the GitHub API. GitHub's own schedule was removed
+# on Dec 6, 2026 because it skipped many runs and created near-duplicate runs.
+# If cron-job.org ever stops, restore these two lines under "on:" as a backup:
+#   schedule:
+#     - cron: "7,37 * * * *"
 on:
-  schedule:
-    - cron: "7,37 * * * *"
   workflow_dispatch:
 
 permissions:
