@@ -39171,3 +39171,26 @@ Go to www.GetYouHome.gov for more information."
 2026-12-21T12:30:28+00:00,2026-12-21T05:30:28-07:00,260402,Nogales,Mariposa,Mexican Border,Closed,12/21/2026,05:26:41,commercial_vehicle,standard_lanes,8,RFID,,,Update Pending,,
 2026-12-21T12:30:28+00:00,2026-12-21T05:30:28-07:00,260403,Nogales,Morley Gate,Mexican Border,Closed,12/21/2026,05:26:41,pedestrian,ready_lanes,4,Manual,,,Update Pending,,
 2026-12-21T12:30:28+00:00,2026-12-21T05:30:28-07:00,260403,Nogales,Morley Gate,Mexican Border,Closed,12/21/2026,05:26:41,pedestrian,standard_lanes,4,Manual,,,Update Pending,,
+2026-12-21T13:00:25+00:00,2026-12-21T06:00:25-07:00,260401,Nogales,Deconcini,Mexican Border,Open,12/21/2026,05:56:43,passenger_vehicle,NEXUS_SENTRI_lanes,8,Manual,,,Lanes Closed,,"Ready Lane is open from 6AM - 10PM seven days a week.  Ready Lane is on the left side as you approach the port.
+Go to www.GetYouHome.gov for more information."
+2026-12-21T13:00:25+00:00,2026-12-21T06:00:25-07:00,260401,Nogales,Deconcini,Mexican Border,Open,12/21/2026,05:56:43,passenger_vehicle,ready_lanes,8,Manual,,,N/A,,"Ready Lane is open from 6AM - 10PM seven days a week.  Ready Lane is on the left side as you approach the port.
+Go to www.GetYouHome.gov for more information."
+2026-12-21T13:00:25+00:00,2026-12-21T06:00:25-07:00,260401,Nogales,Deconcini,Mexican Border,Open,12/21/2026,05:56:43,passenger_vehicle,standard_lanes,8,Manual,6,100,delay,At 6:00 am MST,"Ready Lane is open from 6AM - 10PM seven days a week.  Ready Lane is on the left side as you approach the port.
+Go to www.GetYouHome.gov for more information."
+2026-12-21T13:00:25+00:00,2026-12-21T06:00:25-07:00,260401,Nogales,Deconcini,Mexican Border,Open,12/21/2026,05:56:43,pedestrian,ready_lanes,6,Manual,,,N/A,,"Ready Lane is open from 6AM - 10PM seven days a week.  Ready Lane is on the left side as you approach the port.
+Go to www.GetYouHome.gov for more information."
+2026-12-21T13:00:25+00:00,2026-12-21T06:00:25-07:00,260401,Nogales,Deconcini,Mexican Border,Open,12/21/2026,05:56:43,pedestrian,standard_lanes,6,Manual,3,0,no delay,At 6:00 am MST,"Ready Lane is open from 6AM - 10PM seven days a week.  Ready Lane is on the left side as you approach the port.
+Go to www.GetYouHome.gov for more information."
+2026-12-21T13:00:25+00:00,2026-12-21T06:00:25-07:00,260401,Nogales,Deconcini,Mexican Border,Open,12/21/2026,05:56:43,commercial_vehicle,FAST_lanes,N/A,Manual,,,N/A,,"Ready Lane is open from 6AM - 10PM seven days a week.  Ready Lane is on the left side as you approach the port.
+Go to www.GetYouHome.gov for more information."
+2026-12-21T13:00:25+00:00,2026-12-21T06:00:25-07:00,260401,Nogales,Deconcini,Mexican Border,Open,12/21/2026,05:56:43,commercial_vehicle,standard_lanes,N/A,Manual,,,N/A,,"Ready Lane is open from 6AM - 10PM seven days a week.  Ready Lane is on the left side as you approach the port.
+Go to www.GetYouHome.gov for more information."
+2026-12-21T13:00:25+00:00,2026-12-21T06:00:25-07:00,260402,Nogales,Mariposa,Mexican Border,Closed,12/21/2026,05:56:43,passenger_vehicle,NEXUS_SENTRI_lanes,13,Manual,,,Update Pending,,
+2026-12-21T13:00:25+00:00,2026-12-21T06:00:25-07:00,260402,Nogales,Mariposa,Mexican Border,Closed,12/21/2026,05:56:43,passenger_vehicle,ready_lanes,13,Manual,,,Update Pending,,
+2026-12-21T13:00:25+00:00,2026-12-21T06:00:25-07:00,260402,Nogales,Mariposa,Mexican Border,Closed,12/21/2026,05:56:43,passenger_vehicle,standard_lanes,13,Manual,,,Update Pending,,
+2026-12-21T13:00:25+00:00,2026-12-21T06:00:25-07:00,260402,Nogales,Mariposa,Mexican Border,Closed,12/21/2026,05:56:43,pedestrian,ready_lanes,6,Manual,,,Update Pending,,
+2026-12-21T13:00:25+00:00,2026-12-21T06:00:25-07:00,260402,Nogales,Mariposa,Mexican Border,Closed,12/21/2026,05:56:43,pedestrian,standard_lanes,6,Manual,,,Update Pending,,
+2026-12-21T13:00:25+00:00,2026-12-21T06:00:25-07:00,260402,Nogales,Mariposa,Mexican Border,Closed,12/21/2026,05:56:43,commercial_vehicle,FAST_lanes,8,RFID,,,Update Pending,,
+2026-12-21T13:00:25+00:00,2026-12-21T06:00:25-07:00,260402,Nogales,Mariposa,Mexican Border,Closed,12/21/2026,05:56:43,commercial_vehicle,standard_lanes,8,RFID,,,Update Pending,,
+2026-12-21T13:00:25+00:00,2026-12-21T06:00:25-07:00,260403,Nogales,Morley Gate,Mexican Border,Closed,12/21/2026,05:56:43,pedestrian,ready_lanes,4,Manual,,,Update Pending,,
+2026-12-21T13:00:25+00:00,2026-12-21T06:00:25-07:00,260403,Nogales,Morley Gate,Mexican Border,Closed,12/21/2026,05:56:43,pedestrian,standard_lanes,4,Manual,,,Update Pending,,
